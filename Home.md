@@ -1,6 +1,6 @@
 # 게시글 만들면서 next.js 배워보기
 <li><a href="https://github.com/rowooncoding/my-notice/wiki/23.04.18">23.04.18</a></li>
-<li><a href="">23.04.19</a></li>
+<li><a href="https://github.com/rowooncoding/my-notice/wiki/23-04-19">23.04.19</a></li>
 
 ## 학습 목표
 
