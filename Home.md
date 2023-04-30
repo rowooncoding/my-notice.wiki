@@ -1,4 +1,6 @@
 # 게시글 만들면서 next.js 배워보기
+> 이 정리글의 저작권은 코딩애플 홈페이지 Next.js로 웹서비스 만들기 강좌에 있습니다.
+
 <li><a href="https://github.com/rowooncoding/my-notice/wiki/23.04.18">23.04.18</a></li>
 <li><a href="https://github.com/rowooncoding/my-notice/wiki/23-04-19">23.04.19</a></li>
 <li><a href="https://github.com/rowooncoding/my-notice/wiki/23.04.23">23.04.23</a></li>
